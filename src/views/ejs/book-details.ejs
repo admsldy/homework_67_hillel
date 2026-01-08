@@ -1,0 +1,34 @@
+<!DOCTYPE html>
+<html>
+<head>
+    <meta charset="UTF-8">
+    <title><%= title %></title>
+    <link rel="icon" href="/favicon.ico">
+    <link rel="stylesheet" href="/css/style.css">
+</head>
+<body>
+<div class="container">
+
+    <h1 class="title"><%= book.title %></h1>
+
+    <p class="user-info">
+        <strong>Author:</strong> <%= book.author %>
+    </p>
+
+    <p class="user-info">
+        <strong>Year:</strong> <%= book.year %>
+    </p>
+
+    <p class="user-info">
+        <strong>Description:</strong><br>
+        <%= book.description %>
+    </p>
+
+    <p class="user-info">
+        <strong>Price:</strong> <%= book.price %> грн
+    </p>
+
+    <a class="user-link" href="/books">← Back to books</a>
+</div>
+</body>
+</html>
